@@ -6,7 +6,7 @@
     "require-dev": {
         "composer": "^2.5",
         "rector/rector": "^0.17.0",
-        "phpunit/phpunit": "^9",
+        "phpunit/phpunit": "^9 || ^12",
         "giorgiosironi/eris": "^0.14.0",
         "phpstan/phpstan": "1.11.x-dev",
         "szepeviktor/phpstan-wordpress": "dev-master",
